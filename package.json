@@ -1,7 +1,11 @@
 {
   "name": "opencode-sound-notify",
   "version": "1.0.0",
-  "description": "A satisfying sound the moment your OpenCode agent finishes responding. Zero config, non-blocking, subagent-aware.",
+  "description": "Distinct sounds when your OpenCode agent finishes, asks a question, needs permission, or fails. Zero config, non-blocking, subagent-aware.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alejandro-technology/opencode-sound-notify.git"
+  },
   "type": "module",
   "license": "MIT",
   "packageManager": "pnpm@12.16.1",
