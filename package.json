@@ -1,9 +1,14 @@
 {
-  "name": "opencode-notifications",
-  "version": "1.0.0",
-  "description": "Plays a customizable sound when the OpenCode agent finishes responding. Built against the OpenCode v1.x plugin API.",
+  "name": "opencode-notifications-plugin",
+  "version": "0.1.0",
+  "description": "A satisfying sound the moment your OpenCode agent finishes responding. Zero config, non-blocking, subagent-aware.",
   "type": "module",
+  "author": "alejandro-technology",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alejandro-technology/opencode-notifications-plugin.git"
+  },
   "packageManager": "pnpm@12.16.1",
   "main": "./src/index.ts",
   "exports": {
@@ -13,13 +18,28 @@
     "src",
     "assets"
   ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "notification",
+    "sound",
+    "alert",
+    "macos"
+  ],
   "scripts": {
     "check": "tsc --noEmit",
-    "generate:sound": "node scripts/generate-sound.ts"
+    "generate:sound": "node scripts/generate-sound.ts",
+    "prepublishOnly": "tsc --noEmit"
   },
   "devDependencies": {
     "@opencode-ai/plugin": "^1.19.5",
     "@types/node": "^24.0.0",
     "typescript": "^5.7.2"
+  },
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "msgpackr-extract"
+    ]
   }
 }

@@ -1,4 +1,4 @@
-const PREFIX = "[opencode-notifications]"
+const PREFIX = "[opencode-notifications-plugin]"
 
 export function createLogger() {
   const warned = new Set<string>()
