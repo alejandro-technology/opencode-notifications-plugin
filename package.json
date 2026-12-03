@@ -4,6 +4,7 @@
   "description": "Plays a customizable sound when the OpenCode agent finishes responding. Built against the OpenCode v1.x plugin API.",
   "type": "module",
   "license": "MIT",
+  "packageManager": "pnpm@12.16.1",
   "main": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts"
