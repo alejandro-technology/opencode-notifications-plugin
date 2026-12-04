@@ -1,6 +1,6 @@
 {
   "name": "opencode-notifications-plugin",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Distinct sounds when your OpenCode agent finishes, asks a question, needs permission, or fails. Zero config, non-blocking, subagent-aware.",
   "type": "module",
   "author": "alejandro-technology",
